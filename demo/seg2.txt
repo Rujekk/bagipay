@@ -1,0 +1,1 @@
+Connect your wallet, and BagiPay checks your network. On the wrong chain, one click switches you to Aevum, chain 44005. Sending is simple: paste an address, tap a preset, confirm. Merchants flip to Request mode, enter an amount, and get a payment link and QR code. Scan it, and checkout is pre-filled, ready to pay in one tap.

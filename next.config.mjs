@@ -6,9 +6,23 @@ const stubPath = path.join(
   'stubs/empty-module.js',
 );
 
+const pagesExport = process.env.PAGES_EXPORT === '1';
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // GitHub Pages static export (PAGES_EXPORT=1 only): the app is fully
+  // client-side, so it can ship as static files under /bagipay/.
+  // The normal build (Vercel etc.) is unaffected.
+  ...(pagesExport
+    ? {
+        output: 'export',
+        basePath: '/bagipay',
+        assetPrefix: '/bagipay/',
+        trailingSlash: true,
+        images: { unoptimized: true },
+      }
+    : {}),
   eslint: { ignoreDuringBuilds: true },
   webpack: (config, { webpack }) => {
     // wagmi / WalletConnect pull in a few optional native-ish deps that are

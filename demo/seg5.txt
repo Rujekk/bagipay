@@ -1,0 +1,1 @@
+BagiPay is open source, live on Aevum Testnet, and ready to try. The GitHub repo has the code, the QA report, and every transaction hash. BagiPay: pay and split, minus the friction. Thank you.

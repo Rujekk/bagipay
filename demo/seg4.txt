@@ -1,0 +1,1 @@
+Under the hood, we found something neat. We probed the tUSD8 contract and discovered it tolerates extra data appended to a standard transfer, so BagiPay attaches the invoice ID as plain text inside the transaction itself. No custom contract needed for reconciliation. We proved it live: twenty-two real testnet transactions, all successful, all verifiable on the explorer.

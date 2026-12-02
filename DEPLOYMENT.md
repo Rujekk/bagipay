@@ -61,3 +61,15 @@ placeholder fallback for local development).
    Signing → Pending on Aevum → Confirmed, and the explorer link opens the
    transaction on https://explorer-test.qday.info.
 5. History tab lists the transfer; the receipt modal opens and prints.
+
+---
+
+## As deployed (GitHub Pages)
+
+The live instance runs as a **static export on GitHub Pages** (the app is fully
+client-side): `PAGES_EXPORT=1 npm run build` sets `output: 'export'` +
+`basePath: '/bagipay'` (env-gated in `next.config.mjs`, so the default build is
+unchanged), and the `out/` directory is published to the `gh-pages` branch.
+
+- **Live URL:** https://rujekk.github.io/bagipay/
+- **Demo video:** https://github.com/Rujekk/bagipay/releases/download/v1.0-demo/bagipay-demo.mp4

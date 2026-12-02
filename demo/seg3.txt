@@ -1,0 +1,1 @@
+Here is the standout: Split Bill. Enter the total, add your friends' wallets, and BagiPay divides it: equal shares, or custom percentages like sixty-forty. Everyone gets their own payment link. And every payment produces a clean digital receipt, with the transaction hash and explorer link, ready to print or share.

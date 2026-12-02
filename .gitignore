@@ -7,3 +7,7 @@ dist/
 *.log
 .DS_Store
 next-env.d.ts
+
+# Demo production intermediates / release asset
+demo/*.mp4
+!demo/seg*.mp3

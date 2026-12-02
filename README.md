@@ -10,6 +10,9 @@ transfer that settles on-chain. No accounts, no custodians, no middlemen.
 
 Built for the **Aevum Builder Challenge #1** on DoraHacks.
 
+**▶ Live app: https://rujekk.github.io/bagipay/**
+**🎬 Demo video (1:40): https://github.com/Rujekk/bagipay/releases/download/v1.0-demo/bagipay-demo.mp4**
+
 ---
 
 ## Features
