@@ -1,0 +1,9 @@
+Sending stablecoins still feels like defusing a bomb: long addresses, wrong networks, no receipts. BagiPay fixes that. It is a payment app for tUSD8 on QDay's Aevum Testnet, built for people, not just wallets.
+
+Connect your wallet, and BagiPay checks your network. On the wrong chain, one click switches you to Aevum, chain 44005. Sending is simple: paste an address, tap a preset, confirm. Merchants flip to Request mode, enter an amount, and get a payment link and QR code. Scan it, and checkout is pre-filled, ready to pay in one tap.
+
+Here is the standout: Split Bill. Enter the total, add your friends' wallets, and BagiPay divides it: equal shares, or custom percentages like sixty-forty. Everyone gets their own payment link. And every payment produces a clean digital receipt, with the transaction hash and explorer link, ready to print or share.
+
+Under the hood, we found something neat. We probed the tUSD8 contract and discovered it tolerates extra data appended to a standard transfer, so BagiPay attaches the invoice ID as plain text inside the transaction itself. No custom contract needed for reconciliation. We proved it live: twenty-two real testnet transactions, all successful, all verifiable on the explorer.
+
+BagiPay is open source, live on Aevum Testnet, and ready to try. The GitHub repo has the code, the QA report, and every transaction hash. BagiPay: pay and split, minus the friction. Thank you.
