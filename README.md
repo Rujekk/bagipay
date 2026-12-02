@@ -172,3 +172,59 @@ balance survives repeated takes.
 
 > Testnet software: tUSD8 and tQDAY have no real-world value. Always verify
 > the recipient address before signing a transaction.
+
+## On-Chain Proof / Testnet Activity
+
+Live BagiPay flows executed on **QDay Aevum Testnet (chain 44005)** by the QA
+traffic simulator (`scripts/simulate-traffic.ts`, full log in `qa-report.json`).
+Wallets: PRIMARY `0x1103B8F6A1af197B05f7149C8f56b09400C72746`, TEST1
+`0x6E0844Bd37db03AD8A95518b0A80676531c34d76`, TEST2
+`0x8c26E07568Ba3F0779787426a191A82246024386`. All transactions confirmed
+SUCCESS; the sweep returned every test tUSD8 to PRIMARY (balance restored to
+exactly 5 tUSD8 after each run). A dry-run `eth_call` probe confirmed tUSD8
+tolerates a memo string appended to `transfer` calldata, so invoice payments
+embed their invoice id on-chain (visible in the transaction input data).
+
+### P2P transfers
+
+| Amount | Tx |
+|---|---|
+| 0.387168 tUSD8 | [`0x398e5b41…1725dc`](https://explorer-test.qday.info/tx/0x398e5b41d7b0f8457f8383297df7172316929c50799c1b5b0731ce9e1a1725dc) |
+| 0.249616 tUSD8 | [`0x365381c0…48974f`](https://explorer-test.qday.info/tx/0x365381c043794c2f0117661b7b487b30c3969b3fa8a1ba8e2ff744658b48974f) |
+| 0.05558 tUSD8 | [`0x7de87e16…f787a4`](https://explorer-test.qday.info/tx/0x7de87e16a6f257a8c7cebbb334f6aa4fa871b914ad217120006d84e6e3f787a4) |
+| 0.373377 tUSD8 | [`0xc63eb7f8…04f949`](https://explorer-test.qday.info/tx/0xc63eb7f8ce33887baaf5b5d26bce1f4b19e923aacbde75f85693fb5e9904f949) |
+
+### Invoice settlements
+
+| Amount | Invoice | Tx |
+|---|---|---|
+| 0.129313 tUSD8 | INV-20261202-7529 (memo in qa-report.json) | [`0xac4d88e4…6bce80`](https://explorer-test.qday.info/tx/0xac4d88e408ef9114cacd87f37c036e211c76f0d67067b07d63854a6a936bce80) |
+| 0.436667 tUSD8 | INV-20261202-1144 (memo in qa-report.json) | [`0x85b47b3c…b74e59`](https://explorer-test.qday.info/tx/0x85b47b3c212112272b89d576110e8e5cb3e6c847c720c101f93e95d6c7b74e59) |
+| 0.316744 tUSD8 | INV-20261202-5264 (memo embedded in calldata) | [`0x22fab7bd…45c961`](https://explorer-test.qday.info/tx/0x22fab7bd366d18a8711e8d56d1d6efe96620acda5599d907414c96450e45c961) |
+| 0.446272 tUSD8 | INV-20261202-7228 (memo embedded in calldata) | [`0x88249492…7e4724`](https://explorer-test.qday.info/tx/0x8824949238846fb5320f761d664865bbf52d57448540fb5688ec6837737e4724) |
+
+### Split-Bill distributions
+
+| Amount | Split | Tx |
+|---|---|---|
+| 0.177504 tUSD8 | SPLIT-71077 share | [`0xd7c95629…bf98d0`](https://explorer-test.qday.info/tx/0xd7c9562940ee587cc447109ffb2071d7308ef1d626733e5711db9e4149bf98d0) |
+| 0.118337 tUSD8 | SPLIT-71077 share | [`0xf34f929c…90f639`](https://explorer-test.qday.info/tx/0xf34f929ceac0ed8224b7423f40ad24b7e336663cc96cc13da0e6c9726e90f639) |
+| 0.110325 tUSD8 | SPLIT-50282 share | [`0x1f98106f…929bda`](https://explorer-test.qday.info/tx/0x1f98106f56d56e052e8fa356405ae453b812280c03873e6ef4df0511b0929bda) |
+| 0.07355 tUSD8 | SPLIT-50282 share | [`0x51795f2d…0ff90b`](https://explorer-test.qday.info/tx/0x51795f2ddb9b27c1845ea417762e7186c5909b457525fb58f82e683e370ff90b) |
+| 0.090526 tUSD8 | SPLIT-86153 share | [`0xefcecf99…81e8d0`](https://explorer-test.qday.info/tx/0xefcecf99e2b290fa34e5d72eca058f6116a51be56179f9a444536707ce81e8d0) |
+| 0.060352 tUSD8 | SPLIT-86153 share | [`0x1fa62638…bf572d`](https://explorer-test.qday.info/tx/0x1fa626388cfd3775cfe4f3d44e5e3be11abfb822cfa7ebf139451fc4d1bf572d) |
+| 0.124123 tUSD8 | SPLIT-40996 share | [`0xe9e30a25…2736af`](https://explorer-test.qday.info/tx/0xe9e30a25c72ea9be3e0f86d77ed6f61aed143db42cc4bfa0a74ae732342736af) |
+| 0.08275 tUSD8 | SPLIT-40996 share | [`0xd13feedf…ede911`](https://explorer-test.qday.info/tx/0xd13feedf0daad2a08b0890dff5c8b0cbd33045c537e30f1ce4eb0da4d5ede911) |
+
+### Sweep (gas top-ups & returns)
+
+| Action | Tx |
+|---|---|
+| gas top-up 0.01 tQDAY | [`0x58ce65a5…26baec`](https://explorer-test.qday.info/tx/0x58ce65a530007ee6f3bf00bb00426ecedbe0708421f8f3b1553dda978b26baec) |
+| return 0.417142 tUSD8 | [`0x7893c621…96442d`](https://explorer-test.qday.info/tx/0x7893c621142db95b8947794646130b5578358bc4a59e71d14817224daa96442d) |
+| gas top-up 0.01 tQDAY | [`0x22969d97…b49e0f`](https://explorer-test.qday.info/tx/0x22969d97a56a83967d62085c35c0c8196ec5bc85088d9ba6eeef7bde4fb49e0f) |
+| return 1.265338 tUSD8 | [`0x799fdf1a…096860`](https://explorer-test.qday.info/tx/0x799fdf1a5c1c17025faf25a296c9844fc1de51919a315e2fe2de014c82096860) |
+| return 0.90477 tUSD8 | [`0xd0c2a327…16a51f`](https://explorer-test.qday.info/tx/0xd0c2a327b42ed4edb019c4522db7cfd9ee5ce2a6780b35114df55679ff16a51f) |
+| return 0.644954 tUSD8 | [`0x23e3b15a…74d698`](https://explorer-test.qday.info/tx/0x23e3b15af8c1c7f72cecbf3446d4bb9d11845bced176cb54ca4fcb5f9974d698) |
+
+*22 confirmed transactions across 2 live QA runs (2 Dec 2026).*

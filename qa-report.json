@@ -1,0 +1,482 @@
+{
+  "runs": [
+    {
+      "startedAt": "2026-12-02T02:37:07.199Z",
+      "chainId": 44005,
+      "flags": {
+        "count": 6,
+        "minDelay": 15,
+        "maxDelay": 45,
+        "dryRun": true,
+        "sweepOnly": false,
+        "minTusd8": 0.5
+      },
+      "entries": [
+        {
+          "scenario": "p2p",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "amount": "0.119263",
+          "asset": "tUSD8",
+          "status": "PLANNED"
+        },
+        {
+          "scenario": "invoice",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.492504",
+          "asset": "tUSD8",
+          "memo": "INV-20261202-8416",
+          "status": "PLANNED"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "amount": "0.242271",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-62386",
+          "status": "PLANNED"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.161514",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-62386",
+          "status": "PLANNED"
+        },
+        {
+          "scenario": "p2p",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.121803",
+          "asset": "tUSD8",
+          "status": "PLANNED"
+        },
+        {
+          "scenario": "invoice",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.422771",
+          "asset": "tUSD8",
+          "memo": "INV-20261202-8386",
+          "status": "PLANNED"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "amount": "0.10195",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-56106",
+          "status": "PLANNED"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.067967",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-56106",
+          "status": "PLANNED"
+        }
+      ]
+    },
+    {
+      "startedAt": "2026-12-02T02:37:15.551Z",
+      "chainId": 44005,
+      "flags": {
+        "count": 6,
+        "minDelay": 15,
+        "maxDelay": 45,
+        "dryRun": false,
+        "sweepOnly": false,
+        "minTusd8": 0.5
+      },
+      "entries": [
+        {
+          "scenario": "p2p",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.387168",
+          "asset": "tUSD8",
+          "txHash": "0x398e5b41d7b0f8457f8383297df7172316929c50799c1b5b0731ce9e1a1725dc",
+          "blockNumber": "4650271",
+          "confirmMs": 4007,
+          "gasUsed": "62383",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "invoice",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "amount": "0.129313",
+          "asset": "tUSD8",
+          "memo": "INV-20261202-7529",
+          "txHash": "0xac4d88e408ef9114cacd87f37c036e211c76f0d67067b07d63854a6a936bce80",
+          "blockNumber": "4650314",
+          "confirmMs": 3133,
+          "gasUsed": "62383",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "amount": "0.177504",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-71077",
+          "txHash": "0xd7c9562940ee587cc447109ffb2071d7308ef1d626733e5711db9e4149bf98d0",
+          "blockNumber": "4650343",
+          "confirmMs": 1676,
+          "gasUsed": "45283",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.118337",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-71077",
+          "txHash": "0xf34f929ceac0ed8224b7423f40ad24b7e336663cc96cc13da0e6c9726e90f639",
+          "blockNumber": "4650368",
+          "confirmMs": 1565,
+          "gasUsed": "45283",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "p2p",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.249616",
+          "asset": "tUSD8",
+          "txHash": "0x365381c043794c2f0117661b7b487b30c3969b3fa8a1ba8e2ff744658b48974f",
+          "blockNumber": "4650391",
+          "confirmMs": 3451,
+          "gasUsed": "45283",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "invoice",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.436667",
+          "asset": "tUSD8",
+          "memo": "INV-20261202-1144",
+          "txHash": "0x85b47b3c212112272b89d576110e8e5cb3e6c847c720c101f93e95d6c7b74e59",
+          "blockNumber": "4650434",
+          "confirmMs": 3094,
+          "gasUsed": "45283",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "amount": "0.110325",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-50282",
+          "txHash": "0x1f98106f56d56e052e8fa356405ae453b812280c03873e6ef4df0511b0929bda",
+          "blockNumber": "4650473",
+          "confirmMs": 1144,
+          "gasUsed": "45283",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.07355",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-50282",
+          "txHash": "0x51795f2ddb9b27c1845ea417762e7186c5909b457525fb58f82e683e370ff90b",
+          "blockNumber": "4650504",
+          "confirmMs": 2851,
+          "gasUsed": "45283",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "sweep-dust",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "amount": "0.01",
+          "asset": "tQDAY",
+          "txHash": "0x58ce65a530007ee6f3bf00bb00426ecedbe0708421f8f3b1553dda978b26baec",
+          "blockNumber": "4650530",
+          "confirmMs": 3584,
+          "gasUsed": "21000",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "sweep-return",
+          "from": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "to": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "amount": "0.417142",
+          "asset": "tUSD8",
+          "txHash": "0x7893c621142db95b8947794646130b5578358bc4a59e71d14817224daa96442d",
+          "blockNumber": "4650579",
+          "confirmMs": 3919,
+          "gasUsed": "40471",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "sweep-dust",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.01",
+          "asset": "tQDAY",
+          "txHash": "0x22969d97a56a83967d62085c35c0c8196ec5bc85088d9ba6eeef7bde4fb49e0f",
+          "blockNumber": "4650603",
+          "confirmMs": 3113,
+          "gasUsed": "21000",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "sweep-return",
+          "from": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "to": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "amount": "1.265338",
+          "asset": "tUSD8",
+          "txHash": "0x799fdf1a5c1c17025faf25a296c9844fc1de51919a315e2fe2de014c82096860",
+          "blockNumber": "4650634",
+          "confirmMs": 2041,
+          "gasUsed": "40471",
+          "status": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "startedAt": "2026-12-02T02:44:52.675Z",
+      "chainId": 44005,
+      "flags": {
+        "count": 6,
+        "minDelay": 15,
+        "maxDelay": 45,
+        "dryRun": true,
+        "sweepOnly": false,
+        "minTusd8": 0.5
+      },
+      "memoProbe": "tolerated",
+      "entries": [
+        {
+          "scenario": "p2p",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "amount": "0.442656",
+          "asset": "tUSD8",
+          "status": "PLANNED"
+        },
+        {
+          "scenario": "invoice",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "amount": "0.483761",
+          "asset": "tUSD8",
+          "memo": "INV-20261202-5827",
+          "memoOnChain": true,
+          "status": "PLANNED"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "amount": "0.091752",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-23299",
+          "status": "PLANNED"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.061169",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-23299",
+          "status": "PLANNED"
+        },
+        {
+          "scenario": "p2p",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.327321",
+          "asset": "tUSD8",
+          "status": "PLANNED"
+        },
+        {
+          "scenario": "invoice",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.335419",
+          "asset": "tUSD8",
+          "memo": "INV-20261202-3242",
+          "memoOnChain": true,
+          "status": "PLANNED"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "amount": "0.229909",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-58745",
+          "status": "PLANNED"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.153273",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-58745",
+          "status": "PLANNED"
+        }
+      ]
+    },
+    {
+      "startedAt": "2026-12-02T02:45:04.572Z",
+      "chainId": 44005,
+      "flags": {
+        "count": 6,
+        "minDelay": 15,
+        "maxDelay": 45,
+        "dryRun": false,
+        "sweepOnly": false,
+        "minTusd8": 0.5
+      },
+      "memoProbe": "tolerated",
+      "entries": [
+        {
+          "scenario": "p2p",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.05558",
+          "asset": "tUSD8",
+          "txHash": "0x7de87e16a6f257a8c7cebbb334f6aa4fa871b914ad217120006d84e6e3f787a4",
+          "blockNumber": "4650735",
+          "confirmMs": 3672,
+          "gasUsed": "62371",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "invoice",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "amount": "0.316744",
+          "asset": "tUSD8",
+          "memo": "INV-20261202-5264",
+          "memoOnChain": true,
+          "txHash": "0x22fab7bd366d18a8711e8d56d1d6efe96620acda5599d907414c96450e45c961",
+          "blockNumber": "4650760",
+          "confirmMs": 3082,
+          "gasUsed": "62655",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "amount": "0.090526",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-86153",
+          "txHash": "0xefcecf99e2b290fa34e5d72eca058f6116a51be56179f9a444536707ce81e8d0",
+          "blockNumber": "4650780",
+          "confirmMs": 3300,
+          "gasUsed": "45283",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.060352",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-86153",
+          "txHash": "0x1fa626388cfd3775cfe4f3d44e5e3be11abfb822cfa7ebf139451fc4d1bf572d",
+          "blockNumber": "4650828",
+          "confirmMs": 3225,
+          "gasUsed": "45271",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "p2p",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "amount": "0.373377",
+          "asset": "tUSD8",
+          "txHash": "0xc63eb7f8ce33887baaf5b5d26bce1f4b19e923aacbde75f85693fb5e9904f949",
+          "blockNumber": "4650850",
+          "confirmMs": 3246,
+          "gasUsed": "45283",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "invoice",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.446272",
+          "asset": "tUSD8",
+          "memo": "INV-20261202-7228",
+          "memoOnChain": true,
+          "txHash": "0x8824949238846fb5320f761d664865bbf52d57448540fb5688ec6837737e4724",
+          "blockNumber": "4650891",
+          "confirmMs": 3154,
+          "gasUsed": "45555",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "amount": "0.124123",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-40996",
+          "txHash": "0xe9e30a25c72ea9be3e0f86d77ed6f61aed143db42cc4bfa0a74ae732342736af",
+          "blockNumber": "4650940",
+          "confirmMs": 3272,
+          "gasUsed": "45283",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "split",
+          "from": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "to": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "amount": "0.08275",
+          "asset": "tUSD8",
+          "splitId": "SPLIT-40996",
+          "txHash": "0xd13feedf0daad2a08b0890dff5c8b0cbd33045c537e30f1ce4eb0da4d5ede911",
+          "blockNumber": "4650968",
+          "confirmMs": 1740,
+          "gasUsed": "45283",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "sweep-return",
+          "from": "0x6E0844Bd37db03AD8A95518b0A80676531c34d76",
+          "to": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "amount": "0.90477",
+          "asset": "tUSD8",
+          "txHash": "0xd0c2a327b42ed4edb019c4522db7cfd9ee5ce2a6780b35114df55679ff16a51f",
+          "blockNumber": "4651004",
+          "confirmMs": 3366,
+          "gasUsed": "40471",
+          "status": "SUCCESS"
+        },
+        {
+          "scenario": "sweep-return",
+          "from": "0x8c26E07568Ba3F0779787426a191A82246024386",
+          "to": "0x1103B8F6A1af197B05f7149C8f56b09400C72746",
+          "amount": "0.644954",
+          "asset": "tUSD8",
+          "txHash": "0x23e3b15af8c1c7f72cecbf3446d4bb9d11845bced176cb54ca4fcb5f9974d698",
+          "blockNumber": "4651025",
+          "confirmMs": 3332,
+          "gasUsed": "40471",
+          "status": "SUCCESS"
+        }
+      ]
+    }
+  ]
+}
