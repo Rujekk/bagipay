@@ -74,7 +74,7 @@ BagiPay was exercised end-to-end by its own QA simulator: **22 live transactions
 | --- | --- |
 | GitHub repo | https://github.com/Rujekk/bagipay |
 | Live URL | https://rujekk.github.io/bagipay/ (GitHub Pages static export of this repo) |
-| Demo video URL | https://github.com/Rujekk/bagipay/releases/download/v1.0-demo/bagipay-demo.mp4 (release `v1.0-demo`; script + narration in `demo/`) |
+| Demo video URL | https://rujekk.github.io/bagipay/bagipay-demo.mp4 (GitHub Pages; mirror: GitHub release `v1.0-demo`; script + narration in `demo/`) |
 | Demo wallet (testnet) | `0x1103B8F6A1af197B05f7149C8f56b09400C72746` |
 | On-chain proof | https://github.com/Rujekk/bagipay#on-chain-proof--testnet-activity |
 | Chain / token | Aevum Testnet 44005 / tUSD8 `0x456569838f1d43009A91ebA4263147Afd7233483` |
